@@ -36,11 +36,9 @@ Run your own LLM inside Warp.
 
 `open-warp` is a local, open-source adapter that connects a patched Warp terminal to any OpenAI-compatible provider, including OpenAI, DeepSeek, Ollama, OpenRouter, LM Studio, vLLM, and more.
 
-<p>
-  <a href="https://github.com/sasuke39/open-warp">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sasuke39&repo=open-warp&theme=tokyonight" />
-  </a>
-</p>
+> A local-first bridge between Warp and OpenAI-compatible LLM providers.
+>
+> **Stack:** Go, Rust patches, Protobuf, OpenAI-compatible APIs, macOS app bundling.
 
 Highlights:
 
@@ -81,20 +79,18 @@ Developer experience     simple installs, clear docs, practical automation
 
 ---
 
-## GitHub stats
+## GitHub highlights
 
-<div align="center">
+<p>
+  <a href="https://github.com/sasuke39?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://github.com/sasuke39/open-warp">
+    <img src="https://img.shields.io/badge/Featured-open--warp-00ADD8?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sasuke39&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sasuke39&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=sasuke39&theme=tokyonight&hide_border=true" />
-
-</div>
+I focus on shipping practical open-source tools rather than optimizing profile-card metrics.
 
 ---
 
