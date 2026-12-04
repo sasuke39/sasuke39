@@ -80,4 +80,5 @@ AI Developer Tools       local-first adapters, terminal agents, practical automa
 ## Connect
 
 - GitHub: [@sasuke39](https://github.com/sasuke39)
+- Email: [zhouxianhong@foxmail.com](mailto:zhouxianhong@foxmail.com)
 - Open to discussions on **AI Infra**, **LLM Serving**, **Distributed Systems**, and **Open-Source Collaboration**.
